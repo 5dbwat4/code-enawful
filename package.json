@@ -1,0 +1,11 @@
+{
+  "name": "code-polymerase-core",
+  "version": "1.0.0",
+  "description": "Code polymerase revenge: Clang AST -> ugly-but-equivalent C rewriter",
+  "main": "src/index.js",
+  "bin": {
+    "polymerase": "bin/polymerase"
+  },
+  "private": true,
+  "license": "MIT"
+}
